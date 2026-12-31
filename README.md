@@ -98,11 +98,11 @@ Errors throw `PrivateSuperIntelligenceError` with the API's `code`, `hint` and f
 - [`skills/register-interest`](skills/register-interest/SKILL.md)
 - [`plugin.json`](plugin.json) ([Agent Plugins](https://agent-plugins.org/specification)), [`.claude-plugin/plugin.json`](.claude-plugin/plugin.json) (Claude Code), [`mcp.json`](mcp.json)
 
-Install the official skills from [skills.sh/OperatingSystem-1/private-superintelligence-agent](https://skills.sh/OperatingSystem-1/private-superintelligence-agent) with `npx skills add OperatingSystem-1/private-superintelligence-agent`.
+Install the official skills from [skills.sh/Private-SuperIntelligence-Labs/private-superintelligence-agent](https://skills.sh/Private-SuperIntelligence-Labs/private-superintelligence-agent) with `npx skills add Private-SuperIntelligence-Labs/private-superintelligence-agent`.
 
-Claude Code: `/plugin marketplace add OperatingSystem-1/private-superintelligence-agent`, then `/plugin install private-superintelligence@private-superintelligence`.
+Claude Code: `/plugin marketplace add Private-SuperIntelligence-Labs/private-superintelligence-agent`, then `/plugin install private-superintelligence@private-superintelligence`.
 
-Gemini CLI: `gemini extensions install https://github.com/OperatingSystem-1/private-superintelligence-agent`.
+Gemini CLI: `gemini extensions install https://github.com/Private-SuperIntelligence-Labs/private-superintelligence-agent`.
 
 ## Links
 
@@ -119,7 +119,7 @@ Gemini CLI: `gemini extensions install https://github.com/OperatingSystem-1/priv
 - API versioning & deprecation policy: https://privatesuperintelligence.si/developers/deprecation/
 - Live sandbox: https://privatesuperintelligence.si/sandbox
 - OpenAPI 3.1: https://privatesuperintelligence.si/openapi.json
-- Official skills.sh listing: https://skills.sh/OperatingSystem-1/private-superintelligence-agent
+- Official skills.sh listing: https://skills.sh/Private-SuperIntelligence-Labs/private-superintelligence-agent
 - llms.txt: https://privatesuperintelligence.si/llms.txt
 - Contact: hello@mitosislabs.ai
 
